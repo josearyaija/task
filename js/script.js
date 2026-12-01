@@ -34,10 +34,8 @@ document.addEventListener("DOMContentLoaded", function () {
     updatePhoto(currentIndex - 1);
   }
 
-  // Switch photo when clicking the image itself
   photoFrame.addEventListener("click", showNextPhoto);
 
-  // Switch photo using Next Image and Previous Image buttons
   nextBtn.addEventListener("click", showNextPhoto);
   prevBtn.addEventListener("click", showPreviousPhoto);
 });

@@ -32,7 +32,6 @@ body {
   max-width: 1080px;
 }
 
-/* Top Header Banner */
 .exam-header {
   background: var(--bg-header);
   border: 1px solid var(--border-subtle);
@@ -50,7 +49,6 @@ body {
   color: #ffffff;
 }
 
-/* Shared Panel / Card Styling */
 .panel-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-subtle);
@@ -63,7 +61,6 @@ body {
   border-color: rgba(56, 189, 248, 0.45);
 }
 
-/* Photo Section */
 .photo-box {
   position: relative;
   overflow: hidden;
@@ -73,24 +70,27 @@ body {
 .photo-frame {
   position: relative;
   width: 100%;
-  height: 360px;
+  aspect-ratio: 3 / 4;
   border-radius: 10px;
   overflow: hidden;
   background-color: #0b1120;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .photo-frame img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: contain;
+  object-position: center;
   display: block;
-  transition: transform 0.35s ease, opacity 0.25s ease;
+  transition: filter 0.25s ease, opacity 0.25s ease;
 }
 
 .photo-frame:hover img {
-  transform: scale(1.02);
+  filter: brightness(1.04);
 }
 
 .photo-badge {
@@ -140,8 +140,7 @@ body {
 .btn-gallery:active {
   transform: translateY(0);
 }
-
-/* Details Box */
+s
 .details-box {
   padding: 2rem;
   height: 100%;
@@ -273,10 +272,6 @@ body {
 }
 
 @media (max-width: 767.98px) {
-  .photo-frame {
-    height: 300px;
-  }
-
   .details-box {
     padding: 1.4rem;
   }
